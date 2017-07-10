@@ -37,7 +37,7 @@ Pkg.test("Turing")
 
 If all tests pass, you're ready to start using Turing.
 
-## 3) Usage
+# Basics
 
 A Turing probabilistic program is just a normal Julia program, wrapped in a `@model` macro, that uses some of the special macros illustrated below. Available inference methods include  Importance Sampling (IS), Sequential Monte Carlo (SMC), Particle Gibbs (PG), Hamiltonian Monte Carlo (HMC).
 
