@@ -1,6 +1,6 @@
 [TOC]
 
-- 
+- [How to define a customized distribution](https://github.com/yebai/Turing.jl/wiki/Advanced-usages#how-to-define-a-customized-distribution)
 
 ## How to define a customized distribution
 
