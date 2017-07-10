@@ -39,7 +39,7 @@ Functions for domain transformation which could be required from multi-variate o
 
 ### 3.2 for vectorization support
 
-Also, Turing.jl support a vectorization syntax `data ~ [distribution]`, which will need `rand()` and `logpdf()` to be called on multiple data points. Those for `Flat` are shown below.
+Also, Turing.jl support a vectorization syntax `rv ~ [distribution]`, which will need `rand()` and `logpdf()` to be called on multiple data points. Those for `Flat` are shown below.
 
 ```julia
 Distributions.rand(d::Flat, n::Int) = Vector([rand() for _ = 1:n])
