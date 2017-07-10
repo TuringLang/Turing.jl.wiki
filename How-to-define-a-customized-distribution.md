@@ -35,7 +35,7 @@ Distributions.minimum(d::Flat) = -Inf
 Distributions.maximum(d::Flat) = +Inf
 ```
 
-Other functions which could be required from multi-variate or matrix-variate distributions are `size(d)`, `link(d, x)` and `invlink(d, x)`. Please see `src/samplers/support/transform.jl` for examples.
+Functions for domain transformation which could be required from multi-variate or matrix-variate distributions are `size(d)`, `link(d, x)` and `invlink(d, x)`. Please see `src/samplers/support/transform.jl` for examples.
 
 ### 3.2 for vectorization support
 
