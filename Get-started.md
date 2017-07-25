@@ -84,7 +84,7 @@ The arguments for each sampler are
 * HMCDA: number of samples, total leapfrog length, target accept ratio
 * NUTS: number of samples, target accept ratio
 
-For detailed information please check (APIs)[https://github.com/yebai/Turing.jl/wiki/APIs].
+For detailed information please check [APIs](https://github.com/yebai/Turing.jl/wiki/APIs).
 
 ### Change Turing.jl settings
 
