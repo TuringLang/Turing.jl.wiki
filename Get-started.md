@@ -39,7 +39,11 @@ If all tests pass, you're ready to start using Turing.
 
 # Basics
 
-A Turing probabilistic program is just a normal Julia program, wrapped in a `@model` macro, that uses some of the special macros illustrated below. Available inference methods include  Importance Sampling (IS), Sequential Monte Carlo (SMC), Particle Gibbs (PG), Hamiltonian Monte Carlo (HMC).
+A Turing probabilistic program is just a normal Julia program, wrapped in a `@model` macro, that uses some of the special macros illustrated below. Available inference methods include  Importance Sampling (IS), Sequential Monte Carlo (SMC), Particle Gibbs (PG), Hamiltonian Monte Carlo (HMC), Hamiltonian Monte Carlo with Dual Averaging (HMCDA) and The No-U-Turn Sampler (NUTS).
+
+## Simple Gaussian demo
+
+Below is a simple Gaussian demo illustrate the basic usage of Turing.jl
 
 ```julia
 # Define a simple Normal model with unknown mean and variance.
