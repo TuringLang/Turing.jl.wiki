@@ -45,3 +45,7 @@ Also, Turing.jl support a vectorization syntax `rv ~ [distribution]`, which will
 Distributions.rand(d::Flat, n::Int) = Vector([rand() for _ = 1:n])
 Distributions.logpdf{T<:Real}(d::Flat, x::Vector{T}) = zero(x)
 ```
+
+## Task copying
+
+Turing copies Julia tasks to deliver efficient inference algorithms, but it also provides alternative slower implementation as a fallback. Task copying is enabled by default. Task copying requires building a small C program, which should be done automatically on Linux and Mac systems that have GCC and Make installed.
