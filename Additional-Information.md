@@ -1,14 +1,14 @@
-# Brief introduction to samplers
+## Brief introduction to samplers
 
-## Sequential Monte Carlo
+### Sequential Monte Carlo
 
 Sequential Monte Carlo (SMC) is a set of simulation-based inference algorithms allowing us to approximate any distributions sequentially. The aim of SMC is to estimate unknown quantities from some observations, where the unobserved signal is modelled by a Markov process and the observation is assumed to be conditionally independent given the unobserved signal [1].
 
-## Particle Gibbs
+### Particle Gibbs
 
 The Particle Gibbs (PG) method is a SMC based method that runs multiple passes of the SMC algorithm, where each pass is conditional on the trajectory sampled at the last run of the SMC sampler [2].
 
-## Hamiltonian Monte Carlo
+### Hamiltonian Monte Carlo
 
 Hamiltonian Monte Carlo (HMC) is a Markov Chain Monte Carlo (MCMC) method for generating samples from a probability distribution for which direct sampling is di fficult. It was originally devised by Simon Duane, A.D. Kennedy, Brian Pendleton and Duncan Roweth in 1987 [3].
 
