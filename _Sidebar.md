@@ -5,6 +5,7 @@
   - [Install Julia](https://github.com/yebai/Turing.jl/wiki/Get-started#install-julia)
   - [Install Turing.jl](https://github.com/yebai/Turing.jl/wiki/Get-started#install-turingjl)
 - [Basics](https://github.com/yebai/Turing.jl/wiki/Get-started#basics)
+  - [Simple Gaussian demo](https://github.com/yebai/Turing.jl/wiki/Get-started#simple-gaussian-demo)
   - [Change Turing.jl settings](https://github.com/yebai/Turing.jl/wiki/Get-started#change-turingjl-settings)
     - [AD chunk size](https://github.com/yebai/Turing.jl/wiki/Get-started#ad-chunk-size)
     - [Progress meter](https://github.com/yebai/Turing.jl/wiki/Get-started#progress-meter)
