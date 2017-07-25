@@ -20,11 +20,11 @@ x ~ Normal(0, 1)
 
 # Sampler
 
-## ``IS(n_particles::Int)``
+## `IS(n_particles::Int)`
 
 Importance sampling algorithm.
 
-- `n_particles` is the number of particles used for importance sampling.
+- `n_particles` is the number of particles to use
 
 Example:
 
@@ -32,17 +32,57 @@ Example:
 IS(100)
 ```
 
-## ``SMC(n_particles::Int)``
+## `SMC(n_particles::Int)`
 
 Sequential Monte Carlo sampling algorithm.
 
-- `n_particles` is the number of particles used for importance sampling.
+- `n_particles` is the number of particles to use
 
 Example:
 
 ```julia
 SMC(1000)
 ```
+
+## `PG(n_particles::Int, n_iters::Int)`
+
+Particle Gibbs sampling algorithm.
+
+- `n_particles` is the number of particles to use
+- `n_iters` is the number of MCMC iterations to run, i.e. samples to generate
+
+Example:
+
+```julia
+PG(50, 100)
+```
+
+## `HMC(n_iters::Int, epsilon::Float64, tau::Int)`
+
+Hamiltonian Monte Carlo sampling algorithm.
+
+- `n_iters` is the number of MCMC iterations to run, i.e. samples to generate
+- `epsilon` is the leapfrog step size
+- `tau` is the leapfrog step number
+
+## `HMCDA(n_iters::Int, n_adapt::Int, delta::Float64, lambda::Float64)`
+
+Hamiltonian Monte Carlo sampling algorithm with dual averaging for leapfrog step size adaptation.
+
+- `n_iters` is the number of MCMC iterations to run, i.e. samples to generate
+- `n_adapt` is the number of step used to adapt leapfrog step size
+  - It is set to half of the number of iterations by default, with a maximum threshold of 1,000
+- `delta` is the target accept ratio
+- `lambda` is the total leapfrog length
+
+## NUTS(n_iters::Int, n_adapt::Int, delta::Float64)
+
+No-U-Turn sampling algorithm. 
+
+- `n_iters` is the number of MCMC iterations to run, i.e. samples to generate
+- `n_adapt` is the number of step used to adapt leapfrog step size
+  - It is set to half of the number of iterations by default, with a maximum threshold of 1,000
+- `delta` is the target accept ratio
 
 # TArray
 
