@@ -1,4 +1,4 @@
-# Breif Introduction to Samplers
+# Brief introduction to samplers
 
 ## Sequential Monte Carlo
 
