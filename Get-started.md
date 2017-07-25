@@ -82,10 +82,12 @@ The arguments for each sampler are
 
 ## Change Turing.jl settings
 
+Some of Turing.jl's default settings can be changed for better usage.
+
 ### AD chunk size
 
 Turing.jl uses ForwardDiff.jl for automatic differentiation, which uses the forward-mode chunk-wise AD. The chunk size can be manually set by `setchunksize(new_chunk_size)`, or alternatively, use an auto-tuning helper function `auto_tune_chunk_size!(mf::Function, rep_num=10)` which will do simple profile of using different chunk size and choose the best one. Here `mf` is the model function, e.g. `gdemo([1.5, 2])` and `rep_num` is the number of repetition for profiling.
 
 ### Progress meter
 
-Turing.jl uses ProgressMeter.jl to show the progress of sampling. This can be turned on or off by `turnprogress(true)` and `turnprogress(false)`, of which the former is set as default.
+Turing.jl uses ProgressMeter.jl to show the progress of sampling, which may lead to slow down of inference or even cause bugs in some IDEs due to I/O. This can be turned on or off by `turnprogress(true)` and `turnprogress(false)`, of which the former is set as default.
