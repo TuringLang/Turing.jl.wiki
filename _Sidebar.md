@@ -1,6 +1,6 @@
 # [TOC]
 
-[Get started](https://github.com/yebai/Turing.jl/wiki/Get-started)
+## [Get started](https://github.com/yebai/Turing.jl/wiki/Get-started)
 - [Installation](https://github.com/yebai/Turing.jl/wiki/Get-started#installation)
   - [Install Julia](https://github.com/yebai/Turing.jl/wiki/Get-started#install-julia)
   - [Install Turing.jl](https://github.com/yebai/Turing.jl/wiki/Get-started#install-turingjl)
