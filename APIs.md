@@ -102,6 +102,21 @@ Example:
 NUTS(1000, 500, 0.65)
 ```
 
+### `Gibbs(n_iters, alg_1, alg_2, ...)`
+
+Gibbs compositional MCMC interface.
+
+- `n_iters` is the number of MCMC iterations to run, i.e. samples to generate
+- `alg_1`, `alg_2`, ... are individual sampling algorithms to be used as Gibbs components.
+
+Example:
+
+```julia
+Giibs(1000, HMC(10, 0.2, 3, :a),
+            NUTS(10, 500, 0.65, :b),
+            PG(50, 10, :c))
+```
+
 ## TArray
 
 ## Chain
