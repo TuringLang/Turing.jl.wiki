@@ -1,8 +1,8 @@
-# Installation
+## Installation
 
 To use Turing, you need install Julia first and then install Turing.
 
-## Install Julia
+### Install Julia
 
 You will need Julia 0.5 (or 0.4; but 0.5 is recommended), which you can get from [the official Julia website](http://julialang.org/downloads/).
 
@@ -18,7 +18,7 @@ Juno also needs the command line version installed. This IDE is recommended for 
 
 JuliaBox provides a pre-installed Jupyter notebook for Julia. You can take a shot at Turing without installing Julia on your machine in few seconds.
 
-## Install Turing.jl
+### Install Turing.jl
 
 Turing is an officially registered Julia package, so the following should install a stable version of Turing:
 
@@ -37,11 +37,11 @@ Pkg.test("Turing")
 
 If all tests pass, you're ready to start using Turing.
 
-# Basics
+## Basics
 
 A Turing probabilistic program is just a normal Julia program, wrapped in a `@model` macro, that uses some of the special macros illustrated below. Available inference methods include  Importance Sampling (IS), Sequential Monte Carlo (SMC), Particle Gibbs (PG), Hamiltonian Monte Carlo (HMC), Hamiltonian Monte Carlo with Dual Averaging (HMCDA) and The No-U-Turn Sampler (NUTS).
 
-## Simple Gaussian demo
+### Simple Gaussian demo
 
 Below is a simple Gaussian demo illustrate the basic usage of Turing.jl
 
@@ -84,14 +84,16 @@ The arguments for each sampler are
 * HMCDA: number of samples, total leapfrog length, target accept ratio
 * NUTS: number of samples, target accept ratio
 
-## Change Turing.jl settings
+For detailed information please check (APIs)[https://github.com/yebai/Turing.jl/wiki/APIs].
+
+### Change Turing.jl settings
 
 Some of Turing.jl's default settings can be changed for better usage.
 
-### AD chunk size
+#### AD chunk size
 
 Turing.jl uses ForwardDiff.jl for automatic differentiation, which uses the forward-mode chunk-wise AD. The chunk size can be manually set by `setchunksize(new_chunk_size)`, or alternatively, use an auto-tuning helper function `auto_tune_chunk_size!(mf::Function, rep_num=10)` which will do simple profile of using different chunk size and choose the best one. Here `mf` is the model function, e.g. `gdemo([1.5, 2])` and `rep_num` is the number of repetition for profiling.
 
-### Progress meter
+#### Progress meter
 
 Turing.jl uses ProgressMeter.jl to show the progress of sampling, which may lead to slow down of inference or even cause bugs in some IDEs due to I/O. This can be turned on or off by `turnprogress(true)` and `turnprogress(false)`, of which the former is set as default.
