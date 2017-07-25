@@ -2,7 +2,12 @@ Welcome to the Turing.jl wiki!
 
 [Get started](https://github.com/yebai/Turing.jl/wiki/Get-started)
 - [Installation](https://github.com/yebai/Turing.jl/wiki/Get-started#installation)
+  - [Install Julia](https://github.com/yebai/Turing.jl/wiki/Get-started#install-julia)
+  - [Install Turing.jl](https://github.com/yebai/Turing.jl/wiki/Get-started#install-turingjl)
 - [Basics](https://github.com/yebai/Turing.jl/wiki/Get-started#basics)
+  - [Change Turing.jl settings](https://github.com/yebai/Turing.jl/wiki/Get-started#change-turingjl-settings)
+    - [AD chunk size](https://github.com/yebai/Turing.jl/wiki/Get-started#ad-chunk-size)
+    - [Progress meter](https://github.com/yebai/Turing.jl/wiki/Get-started#progress-meter)
 
 [Advanced usages](https://github.com/yebai/Turing.jl/wiki/Advanced-usages)
 - [Customized distribution](https://github.com/yebai/Turing.jl/wiki/Advanced-usages#how-to-define-a-customized-distribution)
