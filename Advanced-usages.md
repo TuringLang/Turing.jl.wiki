@@ -1,7 +1,3 @@
-[TOC]
-
-- [How to define a customized distribution](https://github.com/yebai/Turing.jl/wiki/Advanced-usages#how-to-define-a-customized-distribution)
-
 ## How to define a customized distribution
 
 Turing.jl supports the use of distributions from the Distributions.jl package. Thus, it also supports the use of customized distributions, by defining them as sub-types of `Distribution` of the Distributions.jl package, as well as corresponding functions.
