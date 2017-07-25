@@ -86,7 +86,22 @@ The arguments for each sampler are
 
 For detailed information please check Turing.jl's [APIs](https://github.com/yebai/Turing.jl/wiki/APIs).
 
-### Change Turing.jl settings
+## Beyond basics
+
+### Working with Mamba.jl
+
+Turing.jl wraps its samples using `Mamba.Chain` so that all the functions working for `Mamba.Chain` can be re-used in Turing.jl. Two typical functions are `Mamba.describe` and `Mamba.plot`, which can be used as follow for an obtained chain `chn`.
+
+```julia
+using Mamba: describe, plot
+
+describe(chn) # gives statistics of the samples
+plot(chn) # lots statistics of the samples
+```
+
+There are a plenty of functions which are useful in Mamaba.jl, e.g. those for convergence diagnostics at [here](http://mambajl.readthedocs.io/en/latest/tutorial.html#convergence-diagnostics).
+
+### Changing default settings
 
 Some of Turing.jl's default settings can be changed for better usage.
 
