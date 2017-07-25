@@ -1,6 +1,6 @@
-# Compiler
+## Compiler
 
-## `macro model(fexpr)`
+### `macro model(fexpr)`
 
 Example:
 
@@ -10,7 +10,7 @@ Example:
 end
 ```
 
-## `macro ~(left, right)`
+### `macro ~(left, right)`
 
 Example:
 
@@ -18,9 +18,9 @@ Example:
 x ~ Normal(0, 1)
 ```
 
-# Sampler
+## Sampler
 
-## `IS(n_particles::Int)`
+### `IS(n_particles::Int)`
 
 Importance sampling algorithm.
 
@@ -32,7 +32,7 @@ Example:
 IS(100)
 ```
 
-## `SMC(n_particles::Int)`
+### `SMC(n_particles::Int)`
 
 Sequential Monte Carlo sampling algorithm.
 
@@ -44,7 +44,7 @@ Example:
 SMC(1000)
 ```
 
-## `PG(n_particles::Int, n_iters::Int)`
+### `PG(n_particles::Int, n_iters::Int)`
 
 Particle Gibbs sampling algorithm.
 
@@ -57,7 +57,7 @@ Example:
 PG(50, 100)
 ```
 
-## `HMC(n_iters::Int, epsilon::Float64, tau::Int)`
+### `HMC(n_iters::Int, epsilon::Float64, tau::Int)`
 
 Hamiltonian Monte Carlo sampling algorithm.
 
@@ -71,7 +71,7 @@ Example:
 HMC(1000, 0.2, 3)
 ```
 
-## `HMCDA(n_iters::Int, n_adapt::Int, delta::Float64, lambda::Float64)`
+### `HMCDA(n_iters::Int, n_adapt::Int, delta::Float64, lambda::Float64)`
 
 Hamiltonian Monte Carlo sampling algorithm with dual averaging for leapfrog step size adaptation.
 
@@ -87,7 +87,7 @@ Example:
 HMCDA(1000, 500, 0.65, 3.0)
 ```
 
-## NUTS(n_iters::Int, n_adapt::Int, delta::Float64)
+### `NUTS(n_iters::Int, n_adapt::Int, delta::Float64)`
 
 No-U-Turn sampling algorithm. 
 
@@ -102,6 +102,6 @@ Example:
 NUTS(1000, 500, 0.65)
 ```
 
-# TArray
+## TArray
 
-# Chain
+## Chain
