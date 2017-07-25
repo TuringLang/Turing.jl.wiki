@@ -60,6 +60,8 @@ c1 = sample(gdemo([1.5, 2]), SMC(1000))
 c2 = sample(gdemo([1.5, 2]), PG(10,1000))
 c3 = sample(gdemo([1.5, 2]), HMC(1000, 0.1, 5))
 c4 = sample(gdemo([1.5, 2]), Gibbs(1000, PG(10, 2, :m), HMC(2, 0.1, 5, :s)))
+c5 = sample(gdemo([1.5, 2]), HMCDA(1000, 0.15, 0.65))
+c6 = sample(gdemo([1.5, 2]), NUTS(1000,  0.65))
 
 # Summarise results
 describe(c3)
@@ -75,3 +77,15 @@ The arguments for each sampler are
 * PG: number of particles, number of iterations
 * HMC: number of samples, leapfrog step size, leapfrog step numbers
 * Gibbs: number of samples, component sampler 1, component sampler 2, ...
+* HMCDA: number of samples, total leapfrog length, target accept ratio
+* NUTS: number of samples, target accept ratio
+
+## Change Turing.jl settings
+
+### AD chunk size
+
+Turing.jl uses ForwardDiff.jl for automatic differentiation, which uses the forward-mode chunk-wise AD. The chunk size can be manually set by `setchunksize(new_chunk_size)`, or alternatively, use an auto-tuning helper function `auto_tune_chunk_size!(mf::Function, rep_num=10)` which will do simple profile of using different chunk size and choose the best one. Here `mf` is the model function, e.g. `gdemo([1.5, 2])` and `rep_num` is the number of repetition for profiling.
+
+### Progress meter
+
+Turing.jl uses ProgressMeter.jl to show the progress of sampling. This can be turned on or off by `turnprogress(true)` and `turnprogress(false)`, of which the former is set as default.
