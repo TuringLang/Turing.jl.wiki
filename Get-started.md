@@ -2,7 +2,7 @@
 
 To use Turing, you need install Julia first and then install Turing.
 
-## 1) Install Julia
+## Install Julia
 
 You will need Julia 0.5 (or 0.4; but 0.5 is recommended), which you can get from [the official Julia website](http://julialang.org/downloads/).
 
@@ -18,7 +18,7 @@ Juno also needs the command line version installed. This IDE is recommended for 
 
 JuliaBox provides a pre-installed Jupyter notebook for Julia. You can take a shot at Turing without installing Julia on your machine in few seconds.
 
-## 2) Install Turing
+## Install Turing.jl
 
 Turing is an officially registered Julia package, so the following should install a stable version of Turing:
 
