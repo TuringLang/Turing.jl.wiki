@@ -11,6 +11,7 @@
 
 ## [Advanced usages](https://github.com/yebai/Turing.jl/wiki/Advanced-usages)
 - [Customized distribution](https://github.com/yebai/Turing.jl/wiki/Advanced-usages#how-to-define-a-customized-distribution)
+- [Task copying](https://github.com/yebai/Turing.jl/wiki/Advanced-usages#task-copying)
 
 ## [APIs](https://github.com/yebai/Turing.jl/wiki/APIs)
 - [Compiler](https://github.com/yebai/Turing.jl/wiki/APIs#compiler)
