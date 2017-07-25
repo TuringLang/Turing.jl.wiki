@@ -5,6 +5,7 @@
   - [Install Julia](https://github.com/yebai/Turing.jl/wiki/Get-started#install-julia)
   - [Install Turing.jl](https://github.com/yebai/Turing.jl/wiki/Get-started#install-turingjl)
 - [Basics](https://github.com/yebai/Turing.jl/wiki/Get-started#basics)
+  - [Introduction](https://github.com/yebai/Turing.jl/wiki/Get-started#introduction)
   - [Simple Gaussian demo](https://github.com/yebai/Turing.jl/wiki/Get-started#simple-gaussian-demo)
   - [Beyond basics](https://github.com/yebai/Turing.jl/wiki/Get-started#beyond-basics)
 
