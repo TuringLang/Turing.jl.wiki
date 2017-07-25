@@ -12,3 +12,6 @@
 
 [Advanced usages](https://github.com/yebai/Turing.jl/wiki/Advanced-usages)
 - [Customized distribution](https://github.com/yebai/Turing.jl/wiki/Advanced-usages#how-to-define-a-customized-distribution)
+
+[Additional information](https://github.com/yebai/Turing.jl/wiki/Additional-Information)
+- [Brief introduction to samplers](https://github.com/yebai/Turing.jl/wiki/Additional-Information#brief-introduction-to-samplers)
