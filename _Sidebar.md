@@ -1,4 +1,4 @@
-# [TOC]
+**[TOC]**
 
 ## [Home](https://github.com/yebai/Turing.jl/wiki)
 
