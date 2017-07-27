@@ -10,7 +10,7 @@ The Particle Gibbs (PG) method is a SMC based method that runs multiple passes o
 
 ### Hamiltonian Monte Carlo
 
-Hamiltonian Monte Carlo (HMC) is a Markov Chain Monte Carlo (MCMC) method for generating samples from a probability distribution for which direct sampling is di fficult. It was originally devised by Simon Duane, A.D. Kennedy, Brian Pendleton and Duncan Roweth in 1987 [3].
+Hamiltonian Monte Carlo (HMC) is a Markov Chain Monte Carlo (MCMC) method for generating samples from a probability distribution for which direct sampling is difficult, with sampling efficiency improved by utilising gradient information. It was originally devised by Simon Duane, A.D. Kennedy, Brian Pendleton and Duncan Roweth in 1987 [3].
 
 ## Reference
 
