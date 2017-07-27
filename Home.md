@@ -3,13 +3,26 @@
 Please use the **T**able **o**f **C**ontent in the sidebar on the right for navigation.
 
 ## Benchmark
+
+Several models are benchmarked against Stan with HMC sampler for 2,000 iterations.
+
+### Results
+
 | Model | Turing | Stan | Ratio |
 | ----- | ------ | ---- | ----- |
-|Mixture-of-Categorical|21.31|5.93|3.59|
-|Bernoulli Model|3.52|0.02|175.88|
-|Binormal (sampling from the prior)|3.31|0.04|82.67|
-|School 8|2.27|0.1|22.69|
-|LDA|84.27|3.12|27.01|
-|Simple Gaussian Model|3.1|0.02|154.89|
-|LDA-vec|18.79|3.12|6.02|
-|Kid|14.62|1.46|10.01|
+|Simple Gaussian Model|1.2|0.06|20.24|
+|Bernoulli Model|1.53|0.05|32.73|
+|School 8|2.34|0.1|24.41|
+|Binormal (sampling from the prior)|0.88|0.11|8.37|
+|Kid|32.66|4.72|6.92|
+|LDA-vec|23.94|3.78|6.34|
+|LDA|72.78|3.78|19.28|
+|Mixture-of-Categorical|22.28|6.41|3.48|
+
+### Info
+
+- **Commit**: f4ca7bfc8a63e5a6825ec272e7dffed7be623b31
+- **Hardware**: MacBook Pro (Retina, 13-inch, Late 2013), 
+  - **Processor**: 2.4 GHz Intel Core i5, 
+  - **Memory**: 8 GB 1600 MHz DDR3
+  - **Graphics**: Intel Iris 1536 MB (not used)
