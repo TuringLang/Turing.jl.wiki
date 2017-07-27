@@ -1,5 +1,7 @@
 # [TOC]
 
+## [Home](https://github.com/yebai/Turing.jl/wiki)
+
 ## [Get started](https://github.com/yebai/Turing.jl/wiki/Get-started)
 - [Installation](https://github.com/yebai/Turing.jl/wiki/Get-started#installation)
   - [Install Julia](https://github.com/yebai/Turing.jl/wiki/Get-started#install-julia)
