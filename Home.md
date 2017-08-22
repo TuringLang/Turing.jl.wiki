@@ -25,7 +25,11 @@ Numbers here are inference time in second - smaller number indicates better perf
 
 #### NOTE 2
 
-Numbers are highly dependent on models and size of data; for different models, Turing is 3 ~ 30 times slower than Stan; for the same model, when the size of data increases, the gap between Turing and Stan becomes very small.
+Numbers are highly dependent on models and size of data. For different models, Turing.jl is generally 3 ~ 30 times slower than Stan. For the same model, when the size of data increases, the gap between Turing and Stan becomes very small.
+
+#### NOTE 3
+
+Turing.jl is currently using ForwardDiff.jl for automatic differentiation, which is believed to be the main reason of slowness of Turing.jl. This AD backend will be replaced by a reverse-mode AD implementation when Julia has a mature one.
 
 ### Info
 
