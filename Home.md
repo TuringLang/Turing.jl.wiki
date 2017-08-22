@@ -19,6 +19,9 @@ Several models are benchmarked against Stan with HMC sampler for 2,000 iteration
 |LDA|72.78|3.78|19.28|
 |Mixture-of-Categorical|22.28|6.41|3.48|
 
+**NOTE 1**: numbers here are inference time in second - smaller number indicates better performance.
+**NOTE 2**: numbers are highly dependent on models and size of data; for different models, Turing is 3 ~ 30 times slower than Stan; for the same model, when the size of data increases, the gap between Turing and Stan becomes very small.
+
 ### Info
 
 - **Commit**: f4ca7bfc8a63e5a6825ec272e7dffed7be623b31
