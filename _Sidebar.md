@@ -13,6 +13,7 @@
 
 ## [Advanced usages](https://github.com/yebai/Turing.jl/wiki/Advanced-usages)
 - [Customized distribution](https://github.com/yebai/Turing.jl/wiki/Advanced-usages#how-to-define-a-customized-distribution)
+- [Avoid Using `@model` Macro](https://github.com/yebai/Turing.jl/wiki/Advanced-usages#avoid-using-model-macro)
 - [Task copying](https://github.com/yebai/Turing.jl/wiki/Advanced-usages#task-copying)
 
 ## [APIs](https://github.com/yebai/Turing.jl/wiki/APIs)
