@@ -46,6 +46,45 @@ Distributions.rand(d::Flat, n::Int) = Vector([rand() for _ = 1:n])
 Distributions.logpdf{T<:Real}(d::Flat, x::Vector{T}) = zero(x)
 ```
 
+## Avoid using `@model` macro
+
+When integrating Turing.jl with other libraries, it's usually necessary to avoid using the `@model` macro. To do that, one needs to understand what the `@model` macro does. It basically
+
+1. Assigns the arguments to corresponding local variables;
+2. Adds two keyword arguments `vi=VarInfo()` and `sampler=nothing`
+3. Always returns `vi` in the end.
+
+Thus taking the `gdemo` as an example, the two code sections below (macro and macro-free) have the same effect.
+
+```julia
+@model gdemo(x) = begin
+  s ~ InverseGamma(2,3)
+  m ~ Normal(0,sqrt(s))
+  x[1] ~ Normal(m, sqrt(s))
+  x[2] ~ Normal(m, sqrt(s))
+  return s, m
+end
+mf = gdemo([1.5, 2.0])
+sample(mf, HMC(1000, 0.1, 5))
+```
+
+```julia
+# Force Turing.jl to initialize its compiler
+@model gdemo(x) = begin end
+gdemo(1)
+
+mf(x=[1.5, 2.0]; vi=Turing.VarInfo(), sampler=nothing) = begin
+  s ~ InverseGamma(2,3)
+  m ~ Normal(0,sqrt(s))
+  x[1] ~ Normal(m, sqrt(s))
+  x[2] ~ Normal(m, sqrt(s))
+  vi
+end
+sample(mf, HMC(1000, 0.1, 5))
+```
+
+Notice that one still needs to call `@model` once to initialise Turing.jl's complier meta-info, during which only the name of arguments matters. This is trivial in most of the integration cases as the name of data could be simply fixed.
+
 ## Task copying
 
 Turing [copies](https://github.com/JuliaLang/julia/issues/4085) Julia tasks to deliver efficient inference algorithms, but it also provides alternative slower implementation as a fallback. Task copying is enabled by default. Task copying requires building a small C program, which should be done automatically on Linux and Mac systems that have GCC and Make installed.
