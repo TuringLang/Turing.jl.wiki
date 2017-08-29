@@ -48,13 +48,13 @@ Distributions.logpdf{T<:Real}(d::Flat, x::Vector{T}) = zero(x)
 
 ## Avoid using `@model` macro
 
-When integrating Turing.jl with other libraries, it's usually necessary to avoid using the `@model` macro. To do that, one needs to understand what the `@model` macro does. It basically
+When integrating Turing.jl with other libraries, it's usually necessary to avoid using the `@model` macro. To achieve this, one needs to understand the `@model` macro, which basically works as a closure and generates an amended function by
 
-1. Assigns the arguments to corresponding local variables;
-2. Adds two keyword arguments `vi=VarInfo()` and `sampler=nothing`
-3. Always returns `vi` in the end.
+1. Assign the arguments to corresponding local variables;
+2. Add two keyword arguments `vi=VarInfo()` and `sampler=nothing` to the 
+3. Force the function to return `vi` in the end.
 
-Thus taking the `gdemo` as an example, the two code sections below (macro and macro-free) have the same effect.
+Thus by doing these three steps manually, one could get rid of the `@model` macro. Taking the `gdemo` as an example, the two code sections below (macro and macro-free) have the same effect.
 
 ```julia
 @model gdemo(x) = begin
@@ -83,7 +83,7 @@ end
 sample(mf, HMC(1000, 0.1, 5))
 ```
 
-Notice that one still needs to call `@model` once to initialise Turing.jl's complier meta-info, during which only the name of arguments matters. This is trivial in most of the integration cases as the name of data could be simply fixed.
+Notice that one still needs to call `@model` once to initialise Turing.jl's complier meta-info, during which only the name of arguments matters (as this will be used to check if a variable is an input or not). This is trivial in most of the integration cases as the name of data could be simply fixed.
 
 ## Task copying
 
