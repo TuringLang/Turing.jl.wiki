@@ -1,0 +1,5 @@
+>Could you please explain what's use_replay in resample!(particles, spl.alg.resampler, ref_particle; use_replay=false) and the difference between TraceR and TraceC. I don't really get this things.
+
+Sure - there are two ways for copying/forking particles in Turing. The first one is based on replaying random variables, while the second one is based on coroutine copying. The first method for particle copying requires storing all random variables generated during execution of a Turing program. For these purposes, we implemented two related data structures: TraceR and TraceC. Basically, TraceR corresponds to TraceReplay, and stores all random variables; while TraceC does not store all random variables.
+
+Regarding use_replay, it tells the resample! function to use replay to copy particles instead of using coroutine copying.
