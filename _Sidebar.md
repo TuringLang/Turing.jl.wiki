@@ -11,6 +11,8 @@
   - [Simple Gaussian demo](https://github.com/yebai/Turing.jl/wiki/Get-started#simple-gaussian-demo)
   - [Beyond basics](https://github.com/yebai/Turing.jl/wiki/Get-started#beyond-basics)
 
+## [Contribute](https://github.com/yebai/Turing.jl/wiki/Constribute)
+
 ## [Advanced usages](https://github.com/yebai/Turing.jl/wiki/Advanced-usages)
 - [Customized distribution](https://github.com/yebai/Turing.jl/wiki/Advanced-usages#how-to-define-a-customized-distribution)
 - [Avoid Using `@model` Macro](https://github.com/yebai/Turing.jl/wiki/Advanced-usages#avoid-using-model-macro)
@@ -26,5 +28,3 @@
 
 ## [Additional information](https://github.com/yebai/Turing.jl/wiki/Additional-Information)
 - [Brief introduction to samplers](https://github.com/yebai/Turing.jl/wiki/Additional-Information#brief-introduction-to-samplers)
-
-## [Contribute](https://github.com/yebai/Turing.jl/wiki/Constribute)
