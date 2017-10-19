@@ -11,7 +11,10 @@
   - [Simple Gaussian demo](https://github.com/yebai/Turing.jl/wiki/Get-started#simple-gaussian-demo)
   - [Beyond basics](https://github.com/yebai/Turing.jl/wiki/Get-started#beyond-basics)
 
-## [Contribute](https://github.com/yebai/Turing.jl/wiki/Constribute)
+## [Contribute](https://github.com/yebai/Turing.jl/wiki/Contribute)
+- [Get started](https://github.com/yebai/Turing.jl/wiki/Contribute#getting-started)
+- [Git workflow](https://github.com/yebai/Turing.jl/wiki/Contribute#git-workflow)
+- [Make a pull request](https://github.com/yebai/Turing.jl/wiki/Contribute#make-a-pull-request)
 
 ## [Advanced usages](https://github.com/yebai/Turing.jl/wiki/Advanced-usages)
 - [Customized distribution](https://github.com/yebai/Turing.jl/wiki/Advanced-usages#how-to-define-a-customized-distribution)
