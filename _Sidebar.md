@@ -26,3 +26,5 @@
 
 ## [Additional information](https://github.com/yebai/Turing.jl/wiki/Additional-Information)
 - [Brief introduction to samplers](https://github.com/yebai/Turing.jl/wiki/Additional-Information#brief-introduction-to-samplers)
+
+## [Contribute](https://github.com/yebai/Turing.jl/wiki/Constribute)
