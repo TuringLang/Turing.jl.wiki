@@ -11,7 +11,7 @@ Turing is an open source project so if you feel you have some relevant skills an
 
 
 ### What could I do ?
-Look at the [issues](https://github.com/yebai/Turing.jl/issues) pages to find something that it would be useful to do.
+Look at the [issues](https://github.com/yebai/Turing.jl/issues) pages to find something that it would be useful to do. For instance, you could implement new features, fix bugs or write example models.
 
 ### Git workflow
 * Make sure that your local master branch is up to date with this repository's one ([for more details](https://stackoverflow.com/questions/7244321/how-do-i-update-a-github-forked-repository)):
