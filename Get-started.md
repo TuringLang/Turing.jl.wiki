@@ -8,7 +8,7 @@ You will need Julia 0.5 (or 0.4; but 0.5 is recommended), which you can get from
 
 It provides three options for users
 
-1. **Recommended** A command line version [Julia/downloads](http://julialang.org/downloads/)
+1. A command line version [Julia/downloads](http://julialang.org/downloads/) (**recommended**)
 2. A community maintained IDE [Juno](http://www.junolab.org/)
 3. [JuliaBox.com](https://www.juliabox.com/) - a Jupyter notebook in the browser
 
@@ -32,7 +32,7 @@ Pkg.build("Turing")
 Pkg.test("Turing")
 ```
 
-**Recommended** If you want to use the latest version of Turing with some experimental features, you can try the following instead:
+[**Recommended**] If you want to use the latest version of Turing with some experimental features, you can try the following instead:
 
 ```julia
 Pkg.update()
