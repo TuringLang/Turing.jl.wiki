@@ -28,6 +28,7 @@ Pkg.add("Turing")
 # Switch to master branch; recommended
 Pkg.checkout("Turing", "master") 
 Pkg.build("Turing")
+
 Pkg.test("Turing")
 ```
 
