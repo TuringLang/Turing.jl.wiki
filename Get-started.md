@@ -25,7 +25,7 @@ Turing is an officially registered Julia package, so the following should instal
 ```julia
 Pkg.add("Turing")
 
-# Use master branch; recommended
+# Switch to master branch; recommended
 Pkg.checkout("Turing", "master") 
 Pkg.build("Turing")
 Pkg.test("Turing")
