@@ -70,20 +70,29 @@ sample(mf, HMC(1000, 0.1, 5))
 
 ```julia
 # Force Turing.jl to initialize its compiler
-@model gdemo(x) = begin end
-gdemo(1)
-
-mf(x=[1.5, 2.0]; vi=Turing.VarInfo(), sampler=nothing) = begin
-  s ~ InverseGamma(2,3)
-  m ~ Normal(0,sqrt(s))
-  x[1] ~ Normal(m, sqrt(s))
-  x[2] ~ Normal(m, sqrt(s))
+mf(vi, sampler; x=[1.5, 2.0]) = begin
+  s = Turing.assume(sampler,
+                    InverseGamma(2, 3),
+                    Turing.VarName(vi, :s, ""),
+                    vi)
+  m = Turing.assume(sampler,
+                    Normal(0,sqrt(s)),
+                    Turing.VarName(vi, :m, ""),
+                    vi)
+  for i = 1:2
+    Turing.observe(sampler,
+                   MvNormal(m, sqrt(s)),
+                   x[i],
+                   vi)
+  end
   vi
 end
+mf() = mf(Turing.VarInfo(), nothing)
+
 sample(mf, HMC(1000, 0.1, 5))
 ```
 
-Notice that one still needs to call `@model` once to initialise Turing.jl's complier meta-info, during which only the name of arguments matters (as this will be used to check if a variable is an input or not). This is trivial in most of the integration cases as the name of data could be simply fixed.
+**Updated** Notice that the use of `~` is also needed to be got rid of due to the fact that in Julia 0.6, `~` is not longer a macro. For this reason, Turing.jl parses `~` in `@model` macro internally to allow this intuitive notation.
 
 ## Task copying
 
