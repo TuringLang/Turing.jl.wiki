@@ -15,7 +15,7 @@ Several models are benchmarked against Stan with HMC sampler for 2,000 iteration
 |School 8|1.2|0.05|24.0|
 |Binormal (sampling from the prior)|0.83|0.03|27.7|
 |Kid|6.9|2.1|3.29|
-|LDA-vec|23.94|3.78|6.34|
+|LDA-vec|10.1|3.2|3.16|
 |LDA|8.04|3.15|2.55|
 |Mixture-of-Categorical|16.6|10.9|1.52|
 
