@@ -10,14 +10,14 @@ Several models are benchmarked against Stan with HMC sampler for 2,000 iteration
 
 | Model | Turing | Stan | Ratio |
 | ----- | ------ | ---- | ----- |
-|Simple Gaussian Model|1.2|0.06|20.24|
-|Bernoulli Model|1.53|0.05|32.73|
-|School 8|2.34|0.1|24.41|
-|Binormal (sampling from the prior)|0.88|0.11|8.37|
-|Kid|32.66|4.72|6.92|
+|Simple Gaussian Model|0.78|0.021|37.1|
+|Bernoulli Model|0.55|0.021|26.2|
+|School 8|1.2|0.05|24.0|
+|Binormal (sampling from the prior)|0.83|0.03|27.7|
+|Kid|6.9|2.1|3.29|
 |LDA-vec|23.94|3.78|6.34|
-|LDA|72.78|3.78|19.28|
-|Mixture-of-Categorical|22.28|6.41|3.48|
+|LDA|8.04|3.15|2.55|
+|Mixture-of-Categorical|16.6|10.9|1.52|
 
 #### NOTE 1
 
