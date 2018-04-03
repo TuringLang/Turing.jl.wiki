@@ -73,15 +73,15 @@ sample(mf, HMC(1000, 0.1, 5))
 mf(vi, sampler; x=[1.5, 2.0]) = begin
   s = Turing.assume(sampler,
                     InverseGamma(2, 3),
-                    Turing.VarName(vi, :s, ""),
+                    Turing.VarName(vi, [:c_s, :s], ""),
                     vi)
   m = Turing.assume(sampler,
                     Normal(0,sqrt(s)),
-                    Turing.VarName(vi, :m, ""),
+                    Turing.VarName(vi, [:c_m, :m], ""),
                     vi)
   for i = 1:2
     Turing.observe(sampler,
-                   MvNormal(m, sqrt(s)),
+                   Normal(m, sqrt(s)),
                    x[i],
                    vi)
   end
