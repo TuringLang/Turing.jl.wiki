@@ -10,14 +10,15 @@ Several models are benchmarked against Stan with HMC sampler for 2,000 iteration
 
 | Model | Turing | Stan | Ratio |
 | ----- | ------ | ---- | ----- |
-|Simple Gaussian Model|0.78|0.021|37.1|
 |Bernoulli Model|0.55|0.021|26.2|
 |School 8|1.2|0.05|24.0|
-|Binormal (sampling from the prior)|0.83|0.03|27.7|
+|100,000D Gaussian|351.4|80.31|4.38|
 |Kid|6.9|2.1|3.29|
-|LDA-vec|10.1|3.2|3.16|
-|LDA|8.04|3.15|2.55|
-|Mixture-of-Categorical|16.6|10.9|1.52|
+|Latent Dirichlet Allocation|156.8|205.3|0.76|
+|Mixture of Categorical|16.6|10.9|1.52|
+|Naive Bayes|630.4|37.27|16.91|
+|Hidden Markov Model|274.97|21.85|12.58|
+|Stochastic Volatility|12.04|0.5769|20.87|
 
 #### NOTE 1
 
@@ -30,6 +31,8 @@ Numbers are highly dependent on models and size of data. For different models, T
 #### NOTE 3
 
 ~~Turing.jl is currently using ForwardDiff.jl for automatic differentiation, which is believed to be the main reason of slowness of Turing.jl. This AD backend will be replaced by a reverse-mode AD implementation when Julia has a mature one.~~
+
+#### NOTE 4
 
 New benchmark based on ReverseDiff.jl. Note when data or model is very small, the constant overhead of Turing.jl makes the ratio very large.
 
