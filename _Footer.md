@@ -1,1 +1,0 @@
-© Copyright 2017, Hong Ge, Adam Scibior, Matej Balog, Zoubin Ghahramani, Kai Xu.
