@@ -9,7 +9,11 @@
 - [Basics](https://github.com/yebai/Turing.jl/wiki/Get-started#basics)
   - [Introduction](https://github.com/yebai/Turing.jl/wiki/Get-started#introduction)
   - [Simple Gaussian demo](https://github.com/yebai/Turing.jl/wiki/Get-started#simple-gaussian-demo)
-  - [Beyond basics](https://github.com/yebai/Turing.jl/wiki/Get-started#beyond-basics)
+  - [Modelling syntax explained](https://github.com/yebai/Turing.jl/wiki/Get-started#modelling-syntax-explained)
+- [Beyond basics](https://github.com/yebai/Turing.jl/wiki/Get-started#beyond-basics)
+  - [Composition sampling using Gibbs](https://github.com/yebai/Turing.jl/wiki/Get-started#composition-sampling-using-gibbs)
+  - [Working with Mamba.jl](https://github.com/yebai/Turing.jl/wiki/Get-started#working-with-mambajl)
+  - [Changing default settings](https://github.com/yebai/Turing.jl/wiki/Get-started#changing-default-settings)
 
 ## [Contribute](https://github.com/yebai/Turing.jl/wiki/Contribute)
 - [Get started](https://github.com/yebai/Turing.jl/wiki/Contribute#getting-started)
