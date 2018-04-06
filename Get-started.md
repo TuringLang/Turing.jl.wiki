@@ -129,6 +129,8 @@ The return chain contains samples of the variables in the model, one can use the
 var_1 = mean(chn[:var_1]) # taking the mean of a variable named var_1
 ```
 
+Note that the key should be a symbol. For this reason, in case of fetching `x[1]` one need to do `chn[Symbol(:x[1])`. Turing.jl provides a macro to work around this expression `chn[sym"x[1]"]`.
+
 ## Beyond basics
 
 ### Composition sampling using Gibbs
