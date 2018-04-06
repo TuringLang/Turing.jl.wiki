@@ -100,7 +100,32 @@ The arguments for each sampler are
 
 For detailed information please check Turing.jl's [APIs](https://github.com/yebai/Turing.jl/wiki/APIs).
 
+### Modelling syntax in detail
+
+Models are wrapped by `@model` with a normal function definition syntax, i.e.
+
+```julia
+@model model_name(arg_1, arg_2) = begin
+  ...
+end
+```
+
+This syntax defines a model which can take data as input to generate a posterior evaluator. The data can be provided either using the same function signature defined, or by using a dictionary containing each argument and its value as pairs, i.e.
+
+```julia
+model_func = model_name(1, 2)
+model_func = model_name(Dict(:arg_1=>1, :arg_2=>2)
+```
+
+This posterior evaluator can then be called by a sampler to run inference, i.e.
+
+```julia
+sample(model_func, HMC(..)) # do inference by sampling using HMC
+``` 
+
 ## Beyond basics
+
+### Composition sampling using Gibbs
 
 ### Working with Mamba.jl
 
