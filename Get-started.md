@@ -100,7 +100,7 @@ The arguments for each sampler are
 
 For detailed information please check Turing.jl's [APIs](https://github.com/yebai/Turing.jl/wiki/APIs).
 
-### Modelling syntax in detail
+### Modelling syntax explained
 
 Models are wrapped by `@model` with a normal function definition syntax, i.e.
 
