@@ -120,8 +120,14 @@ model_func = model_name(Dict(:arg_1=>1, :arg_2=>2)
 This posterior evaluator can then be called by a sampler to run inference, i.e.
 
 ```julia
-sample(model_func, HMC(..)) # do inference by sampling using HMC
+chn = sample(model_func, HMC(..)) # do inference by sampling using HMC
 ``` 
+
+The return chain contains samples of the variables in the model, one can use them do inference, e.g.
+
+```julia
+var_1 = mean(chn[:var_1]) # taking the mean of a variable named var_1
+```
 
 ## Beyond basics
 
