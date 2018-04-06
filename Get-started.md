@@ -127,6 +127,28 @@ sample(model_func, HMC(..)) # do inference by sampling using HMC
 
 ### Composition sampling using Gibbs
 
+Turing.jl provides a Gibbs interface to combine different samplers. For example, one can combine a HMC sampler with a PG sampler to run inference for different parameters in a single model as below.
+
+```julia
+@model simple_choice(xs) = begin
+  p ~ Beta(2, 2)
+  z ~ Categorical(p)
+  for x = xs
+    if z == 1
+      x ~ Normal(0, 1)
+    else
+      x ~ Normal(2, 1)
+    end
+  end
+end
+
+simple_choice_f = simple_choice([1.5, 2.0, 0.3])
+
+chn = sample(simple_choice_f, Gibbs(1000, HMC(1,0.2,3,:p), PG(20,1,:z))
+```
+
+For details of composition sampling in Turing.jl, please check the corresponding [paper](http://xuk.ai/assets/aistats2018-turing.pdf).
+
 ### Working with Mamba.jl
 
 Turing.jl wraps its samples using `Mamba.Chain` so that all the functions working for `Mamba.Chain` can be re-used in Turing.jl. Two typical functions are `Mamba.describe` and `Mamba.plot`, which can be used as follow for an obtained chain `chn`.
