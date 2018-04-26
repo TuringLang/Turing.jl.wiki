@@ -4,7 +4,7 @@ To use Turing, you need install Julia first and then install Turing.
 
 ### Install Julia
 
-You will need Julia 0.5 (or 0.4; but 0.5 is recommended), which you can get from [the official Julia website](http://julialang.org/downloads/).
+You will need Julia 0.6, which you can get from [the official Julia website](http://julialang.org/downloads/).
 
 It provides three options for users
 
