@@ -70,6 +70,8 @@ Below is a simple Gaussian demo illustrate the basic usage of Turing.jl
 end
 ```
 
+Note: for the interests of sanity check, some analytical results on the expectation of samples of this model are E[s] = 49/24 and E[m] = 7/6.
+
 Inference methods are functions which take the probabilistic program as one of the arguments.
 
 ```julia
