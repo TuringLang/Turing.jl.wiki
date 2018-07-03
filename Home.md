@@ -10,15 +10,15 @@ Several models are benchmarked against Stan with HMC sampler for 2,000 iteration
 
 | Model | Turing | Stan | Ratio |
 | ----- | ------ | ---- | ----- |
-|Bernoulli Model|0.55|0.021|26.2|
-|School 8|1.2|0.05|24.0|
-|100,000D Gaussian|351.4|80.31|4.38|
-|Kid|6.9|2.1|3.29|
-|Latent Dirichlet Allocation|156.8|205.3|0.76|
-|Mixture of Categorical|16.6|10.9|1.52|
-|Naive Bayes|630.4|37.27|16.91|
-|Hidden Markov Model|274.97|21.85|12.58|
-|Stochastic Volatility|12.04|0.5769|20.87|
+|[Bernoulli Model](https://github.com/TuringLang/Turing-Examples/blob/master/stan-models/bernoulli.model.jl)|0.55|0.021|26.2|
+|[School 8](https://github.com/TuringLang/Turing-Examples/blob/master/stan-models/school8.model.jl)|1.2|0.05|24.0|
+|[100,000D Gaussian](https://github.com/TuringLang/Turing-Examples/blob/master/aistats2018/high-dim-gauss.model.jl)|351.4|80.31|4.38|
+|[Kid](https://github.com/TuringLang/Turing-Examples/blob/master/benchmarks/kid.run.jl)|6.9|2.1|3.29|
+|[Latent Dirichlet Allocation](https://github.com/TuringLang/Turing-Examples/blob/master/stan-models/lda.model.jl)|156.8|205.3|0.76|
+|[Mixture of Categorical](https://github.com/TuringLang/Turing-Examples/blob/master/stan-models/MoC.model.jl)|16.6|10.9|1.52|
+|[Naive Bayes](https://github.com/TuringLang/Turing-Examples/blob/master/aistats2018/naive-bayes.model.jl)|630.4|37.27|16.91|
+|[Hidden Markov Model](https://github.com/TuringLang/Turing-Examples/blob/master/nips-2017/hmm.model.jl)|274.97|21.85|12.58|
+|[Stochastic Volatility](https://github.com/TuringLang/Turing-Examples/blob/master/nuts-paper/sv_nuts.jl)|12.04|0.5769|20.87|
 
 #### NOTE 1
 
