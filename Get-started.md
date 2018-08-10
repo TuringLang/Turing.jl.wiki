@@ -84,11 +84,11 @@ c5 = sample(gdemo([1.5, 2]), HMCDA(1000, 0.15, 0.65))
 c6 = sample(gdemo([1.5, 2]), NUTS(1000,  0.65))
 
 # Summarise results
-describe(c3)
+Mamba.describe(c3)
 
 # Plot results 
-p = Turing.plot(c3)
-Turing.draw(p, fmt=:pdf, filename="gdemo-plot.pdf")
+p = Mamba.plot(c3)
+Mamba.draw(p, fmt=:pdf, filename="gdemo-plot.pdf")
 ```
 
 The arguments for each sampler are
