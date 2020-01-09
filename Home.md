@@ -8,6 +8,8 @@ Several models are benchmarked against Stan with HMC sampler for 2,000 iteration
 
 ### Results
 
+**WARNING**: These numbers are very outdated. We will update our new benchmark results soon.
+
 | Model | Turing | Stan | Ratio |
 | ----- | ------ | ---- | ----- |
 |[Bernoulli Model](https://github.com/TuringLang/Turing-Examples/blob/master/stan-models/bernoulli.model.jl)|0.55|0.021|26.2|
