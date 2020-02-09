@@ -1,4 +1,4 @@
-# Benchmark
+## Benchmark
 
 Several models are benchmarked against Stan with (static) HMC sampler with 4 leapfrog steps for 2,000 iterations.
 
