@@ -1,8 +1,4 @@
-## Welcome to the Turing.jl wiki!
-
-Please use the **T**able **o**f **C**ontent in the sidebar on the right for navigation.
-
-## Benchmark
+# Benchmark
 
 Several models are benchmarked against Stan with HMC sampler for 2,000 iterations.
 
